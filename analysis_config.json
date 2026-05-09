@@ -1,0 +1,30 @@
+[
+    {
+        "id": "op",
+        "title": "OP",
+        "fields": [],
+        "default_file_template": "{base_name}.raw",
+        "cmd_template": "op"
+    },
+    {
+        "id": "dc",
+        "title": "DC",
+        "fields": [["Source", "v1"], ["Start", "0"], ["Stop", "1.8"], ["Step", "0.01"]],
+        "default_file_template": "{base_name}_dc.raw",
+        "cmd_template": "dc {Source} {Start} {Stop} {Step}"
+    },
+    {
+        "id": "ac",
+        "title": "AC",
+        "fields": [["Type", "dec", ["dec", "oct", "lin"]], ["Points", "10"], ["fStart", "1"], ["fStop", "100meg"]],
+        "default_file_template": "{base_name}_ac.raw",
+        "cmd_template": "ac {Type} {Points} {fStart} {fStop}"
+    },
+    {
+        "id": "tran",
+        "title": "Transient",
+        "fields": [["Tstep", "1n"], ["Tstop", "1u"]],
+        "default_file_template": "{base_name}_tran.raw",
+        "cmd_template": "tran {Tstep} {Tstop}"
+    }
+]
